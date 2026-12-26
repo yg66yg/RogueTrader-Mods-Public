@@ -1,0 +1,64 @@
+RTInventory and BetterTypeSorting Compat Patch v1.0.1
+作者 / Author — Antigravity
+
+[size=5][b]English Description[/b][/size]
+[b]RTInventory & BetterTypeSorting Compat Patch (v1.0.1)[/b]
+
+[size=4][b]Overview[/b][/size]
+Bridges RTInventory, BetterTypeSorting, and InventoryImproved during TypeUp / TypeDown inventory sorting. Preserves InventoryImproved's item filtering (ShouldShowItem), groups items via RTInventory.ItemGroups and WeaponType, delegates intra-group sorting to BetterTypeSorting (ItemsFilter.CompareByType), and aligns rows cleanly with hidden items placed at the end.
+
+[size=4][b]Key Features[/b][/size]
+[list]
+[*]Preserves InventoryImproved hidden/filter state.
+[*]Keeps RTInventory group headers and row alignment.
+[*]Applies BetterTypeSorting sub-type ordering inside each group.
+[*]Idles safely if RTInventory is not installed.
+[/list]
+
+[size=4][b]Usage & Controls[/b][/size]
+Enable in UMM (configured to LoadAfter RTInventory and BetterTypeSorting).
+
+[size=4][b]Requirements & Compatibility[/b][/size]
+[list]
+[*]Requires [url=https://www.nexusmods.com/site/mods/21]Unity Mod Manager[/url].
+[*]Designed for RTInventory + BetterTypeSorting (safe if absent).
+[/list]
+
+[size=4][b]Installation[/b][/size]
+[list=1]
+[*]Download the main archive and extract or install via Unity Mod Manager (UMM).
+[*]Ensure the folder [b]LocalInventoryCompat[/b] containing [b]Info.json[/b] and [b]LocalInventoryCompat101.dll[/b] is placed inside: [code]%AppData%\..\LocalLow\Owlcat Games\Warhammer 40000 Rogue Trader\UnityModManager\[/code]
+[*]Launch the game and verify the mod is enabled in UMM (Ctrl + F10).
+[/list]
+
+[line]
+
+[size=5][b]中文详细介绍[/b][/size]
+[b]背包分类与增强兼容补丁 (v1.0.1)[/b]
+
+[size=4][b]模组简介[/b][/size]
+解决 RTInventory、InventoryImproved 与 BetterTypeSorting 同时启用时的背包排序冲突：按类型升降序排序时保留 InventoryImproved 的隐藏/过滤结果，按 RTInventory 分组与武器类型归类，组内排序委托给 BetterTypeSorting，并按行对齐换行、将隐藏物品排至末尾。
+
+[size=4][b]核心功能[/b][/size]
+[list]
+[*]保留 InventoryImproved 的过滤与隐藏状态。
+[*]保留 RTInventory 的物品分组与按行对齐换行。
+[*]组内自动调用 BetterTypeSorting 的子类型排序逻辑。
+[*]未安装 RTInventory 时自动静默待机，不报错。
+[/list]
+
+[size=4][b]使用方法与设置[/b][/size]
+在 UMM 中启用即可（已配置在 RTInventory 与 BetterTypeSorting 之后加载）。
+
+[size=4][b]前置要求与兼容性[/b][/size]
+[list]
+[*]需要安装 [url=https://www.nexusmods.com/site/mods/21]Unity Mod Manager[/url]。
+[*]推荐搭配 RTInventory 与 BetterTypeSorting 使用（缺失时安全待机）。
+[/list]
+
+[size=4][b]安装说明[/b][/size]
+[list=1]
+[*]下载主文件压缩包，使用 Unity Mod Manager 直接安装或手动解压。
+[*]确保包含 [b]Info.json[/b] 与 [b]LocalInventoryCompat101.dll[/b] 的 [b]LocalInventoryCompat[/b] 文件夹位于以下路径：[code]%AppData%\..\LocalLow\Owlcat Games\Warhammer 40000 Rogue Trader\UnityModManager\[/code]
+[*]启动游戏，按 Ctrl + F10 打开 UMM 面板确认模组已启用即可。
+[/list]

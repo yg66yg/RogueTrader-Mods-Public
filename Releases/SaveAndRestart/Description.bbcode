@@ -1,0 +1,64 @@
+Save and Restart (ESC Menu Button) v1.1.0
+作者 / Author — Antigravity
+
+[size=5][b]English Description[/b][/size]
+[b]Save and Restart (ESC Menu Button) (v1.1.0)[/b]
+
+[size=4][b]Overview[/b][/size]
+Patches EscMenuBaseView to add a 'Save and Restart' button directly above 'Quit Game' in the ESC pause menu. When clicked (and saving is allowed), it performs a Quick Save, waits for the save to finish, launches a background PowerShell helper to wait for exit and relaunch the game executable, and cleanly quits.
+
+[size=4][b]Key Features[/b][/size]
+[list]
+[*]One-click Save + Quit + Relaunch directly from the ESC menu.
+[*]Respects game's IsSavingAllowed state to prevent unsafe saves.
+[*]Toggleable anytime in UMM.
+[*]Save and Quit is also available.
+[/list]
+
+[size=4][b]Usage & Controls[/b][/size]
+Press ESC in-game and click 'Save and Restart'.
+
+[size=4][b]Requirements & Compatibility[/b][/size]
+[list]
+[*]Requires [url=https://www.nexusmods.com/site/mods/21]Unity Mod Manager[/url].
+[*]None (Windows PowerShell required for relaunch).
+[/list]
+
+[size=4][b]Installation[/b][/size]
+[list=1]
+[*]Download the main archive and extract or install via Unity Mod Manager (UMM).
+[*]Ensure the folder [b]SaveAndRestart[/b] containing [b]Info.json[/b] and [b]SaveAndRestart.dll[/b] is placed inside: [code]%AppData%\..\LocalLow\Owlcat Games\Warhammer 40000 Rogue Trader\UnityModManager\[/code]
+[*]Launch the game and verify the mod is enabled in UMM (Ctrl + F10).
+[/list]
+
+[line]
+
+[size=5][b]中文详细介绍[/b][/size]
+[b]保存并重启 (v1.1.0)[/b]
+
+[size=4][b]模组简介[/b][/size]
+在 ESC 暂停菜单的「退出游戏」上方新增「保存并重启」按钮。点击后（在允许存档的状态下）自动执行快速存档并等待完成，随后启动后台 PowerShell 进程等待游戏退出并自动重新启动主程序。
+
+[size=4][b]核心功能[/b][/size]
+[list]
+[*]ESC 菜单一键完成「快速存档 + 退出 + 自动重启游戏」。
+[*]严格遵循游戏本身的 IsSavingAllowed 存档许可校验。
+[*]支持在 UMM 中随时开关。
+[*]另有保存并退出选项。
+[/list]
+
+[size=4][b]使用方法与设置[/b][/size]
+游戏内按 ESC 打开菜单，点击「保存并重启」即可。
+
+[size=4][b]前置要求与兼容性[/b][/size]
+[list]
+[*]需要安装 [url=https://www.nexusmods.com/site/mods/21]Unity Mod Manager[/url]。
+[*]无额外前置 Mod（依赖 Windows 自带 powershell.exe 执行重启）。
+[/list]
+
+[size=4][b]安装说明[/b][/size]
+[list=1]
+[*]下载主文件压缩包，使用 Unity Mod Manager 直接安装或手动解压。
+[*]确保包含 [b]Info.json[/b] 与 [b]SaveAndRestart.dll[/b] 的 [b]SaveAndRestart[/b] 文件夹位于以下路径：[code]%AppData%\..\LocalLow\Owlcat Games\Warhammer 40000 Rogue Trader\UnityModManager\[/code]
+[*]启动游戏，按 Ctrl + F10 打开 UMM 面板确认模组已启用即可。
+[/list]

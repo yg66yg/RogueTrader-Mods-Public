@@ -1,0 +1,60 @@
+Enemy HP Diminishing Curve (DifficultyMod Addon) v1.3.0
+作者 / Author — 666622
+
+[size=5][b]English Description[/b][/size]
+[b]Enemy HP Diminishing Curve (DifficultyMod Addon) (v1.3.0)[/b]
+
+[size=4][b]Overview[/b][/size]
+An addon for DifficultyMod that patches EnemyHitPointsPercentModifier to 200% and intercepts UnitDifficultyModifiersManager.AddPercentModifier for enemy HitPoints, recalculating the bonus percentage as Math.Round(30000.0 / (100 + hp.BaseValue)). This gives low-HP enemies a meaningful boost while preventing high-HP bosses from becoming absurd bullet sponges.
+
+[size=4][b]Key Features[/b][/size]
+[list]
+[*]Dynamic diminishing HP scaling formula: round(30000 / (100 + BaseHP)).
+[*]Integrates directly with DifficultyMod presets.
+[/list]
+
+[size=4][b]Usage & Controls[/b][/size]
+Install alongside DifficultyMod; activates automatically.
+
+[size=4][b]Requirements & Compatibility[/b][/size]
+[list]
+[*]Requires [url=https://www.nexusmods.com/site/mods/21]Unity Mod Manager[/url].
+[*]Requires DifficultyMod.
+[/list]
+
+[size=4][b]Installation[/b][/size]
+[list=1]
+[*]Download the main archive and extract or install via Unity Mod Manager (UMM).
+[*]Ensure the folder [b]LocalDoubleHP[/b] containing [b]Info.json[/b] and [b]Curve.dll[/b] is placed inside: [code]%AppData%\..\LocalLow\Owlcat Games\Warhammer 40000 Rogue Trader\UnityModManager\[/code]
+[*]Launch the game and verify the mod is enabled in UMM (Ctrl + F10).
+[/list]
+
+[line]
+
+[size=5][b]中文详细介绍[/b][/size]
+[b]敌人生命递减倍率 (v1.3.0)[/b]
+
+[size=4][b]模组简介[/b][/size]
+DifficultyMod 的配套难度曲线补丁：将 EnemyHitPointsPercentModifier 基准回调设为 200%，并在敌方单位计算生命百分比加成时应用递减公式 Math.Round(30000.0 / (100 + hp.BaseValue))，使低血量杂兵获得较高倍率提升、高血量 Boss 保持合理倍率不至于过度膨胀。
+
+[size=4][b]核心功能[/b][/size]
+[list]
+[*]敌人生命递减倍率公式：round(30000 / (100 + 基础生命))。
+[*]直接集成并覆写 DifficultyMod 的敌人生命预设曲线。
+[/list]
+
+[size=4][b]使用方法与设置[/b][/size]
+需配合 DifficultyMod 一同安装，启用后自动生效。
+
+[size=4][b]前置要求与兼容性[/b][/size]
+[list]
+[*]需要安装 [url=https://www.nexusmods.com/site/mods/21]Unity Mod Manager[/url]。
+[*]强依赖前置 Mod：DifficultyMod。
+[/list]
+
+[size=4][b]安装说明[/b][/size]
+[list=1]
+[*]下载主文件压缩包，使用 Unity Mod Manager 直接安装或手动解压。
+[*]确保包含 [b]Info.json[/b] 与 [b]Curve.dll[/b] 的 [b]LocalDoubleHP[/b] 文件夹位于以下路径：[code]%AppData%\..\LocalLow\Owlcat Games\Warhammer 40000 Rogue Trader\UnityModManager\[/code]
+[*]启动游戏，按 Ctrl + F10 打开 UMM 面板确认模组已启用即可。
+[/list]
