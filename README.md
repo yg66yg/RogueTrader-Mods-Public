@@ -26,7 +26,7 @@
 | [RTInventory & BetterTypeSorting Compat Patch - 背包分类与增强兼容补丁](Releases/LocalInventoryCompat/) | [v1.0.1](Releases/LocalInventoryCompat/LocalInventoryCompat-v1.0.1.zip) | Antigravity |
 | [Save Load Compatibility Fix - 读档兼容补丁](Releases/LocalLoadCompatibility/) | [v1.0.0](Releases/LocalLoadCompatibility/LocalLoadCompatibility-v1.0.0.zip) | Codex |
 | [Repeat Orders - Unlimited Voice of Command - 重复指挥](Releases/LocalOrders/) | [v1.0.3](Releases/LocalOrders/LocalOrders-v1.0.3.zip) | Codex |
-| [Party Fit 16 - Auto Fleet, Augments & Gear Exchange - 16人队伍阵型适配与舰船/义肢自动配装](Releases/LocalPartyFit16/) | [v1.6.0](Releases/LocalPartyFit16/LocalPartyFit16-v1.6.0.zip) | Codex |
+| [Party Fit 16 - Auto Fleet, Augments & Gear Exchange - 16人队伍阵型适配与舰船/义肢自动配装](Releases/LocalPartyFit16/) | [v1.7.0](Releases/LocalPartyFit16/LocalPartyFit16-v1.7.0.zip) | Codex |
 | [Party Auto Equip & Cargo Organizer - 全队智能配装与货仓整理](Releases/PartyAutoEquip/) | [v2.2.0](Releases/PartyAutoEquip/PartyAutoEquip-v2.2.0.zip) | Antigravity |
 | [Pasqal, Yrliet and Idira Never Miss - 帕斯卡、伊莉耶特与伊迪拉必中](Releases/PasqalNeverMiss/) | [v1.2.0](Releases/PasqalNeverMiss/PasqalNeverMiss-v1.2.0.zip) | Codex |
 | [Press the Advantage - Castable on Allies - 扩大优势可给队友](Releases/PressAdvantageAlly/) | [v1.0.0](Releases/PressAdvantageAlly/PressAdvantageAlly-v1.0.0.zip) | Antigravity |
