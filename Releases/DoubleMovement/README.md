@@ -1,6 +1,6 @@
 # 1.5x Movement Points and Full MP Bring It Down
 
-[DoubleMovement-v1.2.0.zip](DoubleMovement-v1.2.0.zip) · 作者 / Credit — Codex
+[DoubleMovement-v1.2.0.zip](https://github.com/yg66yg/RogueTrader-Mods-Public/releases/download/mods-2027-01-02/DoubleMovement-v1.2.0.zip) · 作者 / Credit — Codex
 
 ![DoubleMovement](DoubleMovement.png)
 

@@ -1,6 +1,6 @@
 # Dialog Checkpoint and Opening Autosaves
 
-[DialogCheckpoint-v0.6.3.zip](DialogCheckpoint-v0.6.3.zip) · RT Modding
+[DialogCheckpoint-v0.6.3.zip](https://github.com/yg66yg/RogueTrader-Mods-Public/releases/download/mods-2027-01-02/DialogCheckpoint-v0.6.3.zip) · RT Modding
 
 ![DialogCheckpoint](DialogCheckpoint.png)
 

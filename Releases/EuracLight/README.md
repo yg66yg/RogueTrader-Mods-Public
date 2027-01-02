@@ -1,6 +1,6 @@
 # Eurac Light - Soft Global Lighting
 
-[EuracLight-v2.0.0.zip](EuracLight-v2.0.0.zip) · 作者 / Credit — Local
+[EuracLight-v2.0.0.zip](https://github.com/yg66yg/RogueTrader-Mods-Public/releases/download/mods-2027-01-02/EuracLight-v2.0.0.zip) · 作者 / Credit — Local
 
 ![EuracLight](EuracLight.png)
 

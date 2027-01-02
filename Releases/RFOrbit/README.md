@@ -1,6 +1,6 @@
 # RF Orbit - Camera Pitch Control (RF)
 
-[RFOrbit-v1.0.0.zip](RFOrbit-v1.0.0.zip) · 作者 / Credit — Local
+[RFOrbit-v1.0.0.zip](https://github.com/yg66yg/RogueTrader-Mods-Public/releases/download/mods-2027-01-02/RFOrbit-v1.0.0.zip) · 作者 / Credit — Local
 
 ![RFOrbit](RFOrbit.png)
 

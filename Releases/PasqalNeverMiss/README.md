@@ -1,6 +1,6 @@
 # Pasqal Yrliet and Idira Never Miss
 
-[PasqalNeverMiss-v1.2.0.zip](PasqalNeverMiss-v1.2.0.zip) · 作者 / Credit — Codex
+[PasqalNeverMiss-v1.2.0.zip](https://github.com/yg66yg/RogueTrader-Mods-Public/releases/download/mods-2027-01-02/PasqalNeverMiss-v1.2.0.zip) · 作者 / Credit — Codex
 
 ![PasqalNeverMiss](PasqalNeverMiss.png)
 

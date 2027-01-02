@@ -1,6 +1,6 @@
 # Blade Dance Friendly-Fire Protection
 
-[StrikeTeam-v1.1.0.zip](StrikeTeam-v1.1.0.zip) · 作者 / Credit — 666622
+[StrikeTeam-v1.1.0.zip](https://github.com/yg66yg/RogueTrader-Mods-Public/releases/download/mods-2027-01-02/StrikeTeam-v1.1.0.zip) · 作者 / Credit — 666622
 
 ![StrikeTeam](StrikeTeam.png)
 

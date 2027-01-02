@@ -1,6 +1,6 @@
 # Bring It Down Reload and Extra Shot
 
-[BringItDownReloadAndShot-v1.4.1.zip](BringItDownReloadAndShot-v1.4.1.zip) · 作者 / Credit — Antigravity
+[BringItDownReloadAndShot-v1.4.1.zip](https://github.com/yg66yg/RogueTrader-Mods-Public/releases/download/mods-2027-01-02/BringItDownReloadAndShot-v1.4.1.zip) · 作者 / Credit — Antigravity
 
 ![BringItDownReloadAndShot](BringItDownReloadAndShot.png)
 

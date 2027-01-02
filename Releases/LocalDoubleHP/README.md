@@ -1,6 +1,6 @@
 # Enemy HP Diminishing Curve (DifficultyMod Addon)
 
-[LocalDoubleHP-v1.3.0.zip](LocalDoubleHP-v1.3.0.zip) · 作者 / Credit — 666622
+[LocalDoubleHP-v1.3.0.zip](https://github.com/yg66yg/RogueTrader-Mods-Public/releases/download/mods-2027-01-02/LocalDoubleHP-v1.3.0.zip) · 作者 / Credit — 666622
 
 ![LocalDoubleHP](LocalDoubleHP.png)
 

@@ -1,6 +1,6 @@
 # Desktop 40k.ahk Launcher
 
-[Local40KScript-v1.0.1.zip](Local40KScript-v1.0.1.zip) · 作者 / Credit — Local
+[Local40KScript-v1.0.1.zip](https://github.com/yg66yg/RogueTrader-Mods-Public/releases/download/mods-2027-01-02/Local40KScript-v1.0.1.zip) · 作者 / Credit — Local
 
 ![Local40KScript](Local40KScript.png)
 

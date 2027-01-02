@@ -1,11 +1,11 @@
 # High View - Extended Camera Zoom Out
 
-[HighView-v1.4.0.zip](HighView-v1.4.0.zip) · 作者 / Credit — Codex
+[HighView-v1.4.1.zip](https://github.com/yg66yg/RogueTrader-Mods-Public/releases/download/mods-2027-01-02/HighView-v1.4.1.zip) · 作者 / Credit — Codex
 
 ![HighView](HighView.png)
 
 ## English Description
-**High View - Extended Camera Zoom Out (v1.4.0)**
+**High View - Extended Camera Zoom Out (v1.4.1)**
 
 ## Overview
 Significantly extends the ground exploration and combat camera zoom-out limit beyond vanilla caps (up to +60 extra distance along the camera line of sight), without breaking camera pivot rotation or pause behavior.
@@ -36,7 +36,7 @@ Scroll wheel, hold middle mouse button and drag up/down, or use Ctrl + PageUp / 
 [line]
 
 ## 中文详细介绍
-**高空视角与全高度去雾 (v1.4.0)**
+**高空视角与全高度去雾 (v1.4.1)**
 
 ## 模组简介
 大幅扩展地面探索与战斗镜头的拉远（Zoom Out）上限，将超出原版限制的拉远量路由至额外视距（最高 +60），沿相机视线后移且不影响旋转枢轴与暂停态操作。

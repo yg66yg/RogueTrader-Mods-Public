@@ -1,6 +1,6 @@
 # Abital - The Thirteenth Bell
 
-[Abital-v1.3.1.zip](Abital-v1.3.1.zip) · 作者 / Credit — 666622
+[Abital-v1.3.1.zip](https://github.com/yg66yg/RogueTrader-Mods-Public/releases/download/mods-2027-01-02/Abital-v1.3.1.zip) · 作者 / Credit — 666622
 
 ![Abital](Abital.png)
 

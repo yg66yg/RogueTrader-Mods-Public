@@ -1,6 +1,6 @@
 # RTInventory and BetterTypeSorting Compat Patch
 
-[LocalInventoryCompat-v1.0.1.zip](LocalInventoryCompat-v1.0.1.zip) · 作者 / Credit — Antigravity
+[LocalInventoryCompat-v1.0.1.zip](https://github.com/yg66yg/RogueTrader-Mods-Public/releases/download/mods-2027-01-02/LocalInventoryCompat-v1.0.1.zip) · 作者 / Credit — Antigravity
 
 ![LocalInventoryCompat](LocalInventoryCompat.png)
 

@@ -1,11 +1,11 @@
 # Inferno Balance Revert
 
-[OwlcatBalanceRevert-v1.0.0.zip](OwlcatBalanceRevert-v1.0.0.zip) · 作者 / Credit — Antigravity
+[OwlcatBalanceRevert-v1.1.0.zip](https://github.com/yg66yg/RogueTrader-Mods-Public/releases/download/mods-2027-01-02/OwlcatBalanceRevert-v1.1.0.zip) · 作者 / Credit — Antigravity
 
 ![OwlcatBalanceRevert](OwlcatBalanceRevert.png)
 
 ## English Description
-**Inferno Balance Revert (v1.0.0)**
+**Inferno Balance Revert (v1.1.0)**
 
 ## Overview
 Adjusts burst classification for Inferno using the InfernoAsMelee option.
@@ -34,7 +34,7 @@ Enable in Unity Mod Manager (Ctrl + F10) and restart the game. Check Inferno int
 [line]
 
 ## 中文详细介绍
-**炼狱技能机制还原 (v1.0.0)**
+**炼狱技能机制还原 (v1.1.0)**
 
 ## 模组简介
 通过 InfernoAsMelee 选项调整炼狱技能的连射判定。

@@ -1,6 +1,6 @@
 # Linear Camera - Snappy Panning
 
-[LinearCamera-v1.1.0.zip](LinearCamera-v1.1.0.zip) · 作者 / Credit — Antigravity
+[LinearCamera-v1.1.0.zip](https://github.com/yg66yg/RogueTrader-Mods-Public/releases/download/mods-2027-01-02/LinearCamera-v1.1.0.zip) · 作者 / Credit — Antigravity
 
 ![LinearCamera](LinearCamera.png)
 

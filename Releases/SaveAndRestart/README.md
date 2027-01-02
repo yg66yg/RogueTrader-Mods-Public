@@ -1,11 +1,11 @@
 # Save and Restart (ESC Menu Button)
 
-[SaveAndRestart-v1.1.0.zip](SaveAndRestart-v1.1.0.zip) · 作者 / Credit — Antigravity
+[SaveAndRestart-v1.2.0.zip](https://github.com/yg66yg/RogueTrader-Mods-Public/releases/download/mods-2027-01-02/SaveAndRestart-v1.2.0.zip) · 作者 / Credit — Antigravity
 
 ![SaveAndRestart](SaveAndRestart.png)
 
 ## English Description
-**Save and Restart (ESC Menu Button) (v1.1.0)**
+**Save and Restart (ESC Menu Button) (v1.2.0)**
 
 ## Overview
 Patches EscMenuBaseView to add a 'Save and Restart' button directly above 'Quit Game' in the ESC pause menu. When clicked (and saving is allowed), it performs a Quick Save, waits for the save to finish, launches a background PowerShell helper to wait for exit and relaunch the game executable, and cleanly quits.
@@ -37,7 +37,7 @@ Press ESC in-game and click 'Save and Restart'.
 [line]
 
 ## 中文详细介绍
-**保存并重启 (v1.1.0)**
+**保存并重启 (v1.2.0)**
 
 ## 模组简介
 在 ESC 暂停菜单的「退出游戏」上方新增「保存并重启」按钮。点击后（在允许存档的状态下）自动执行快速存档并等待完成，随后启动后台 PowerShell 进程等待游戏退出并自动重新启动主程序。

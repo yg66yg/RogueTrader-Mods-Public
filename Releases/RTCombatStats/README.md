@@ -1,11 +1,11 @@
 # Combat Damage and Kill Stats
 
-[RTCombatStats-v1.2.0.zip](RTCombatStats-v1.2.0.zip) · 作者 / Credit — Antigravity
+[RTCombatStats-v1.3.0.zip](https://github.com/yg66yg/RogueTrader-Mods-Public/releases/download/mods-2027-01-02/RTCombatStats-v1.3.0.zip) · 作者 / Credit — Antigravity
 
 ![RTCombatStats](RTCombatStats.png)
 
 ## English Description
-**Combat Damage and Kill Stats (v1.2.0)**
+**Combat Damage and Kill Stats (v1.3.0)**
 
 ## Overview
 Tracks damage and kills and restores statistics from a local cache linked to your saves.
@@ -34,7 +34,7 @@ Enable in Unity Mod Manager (Ctrl + F10) and restart the game. Play a battle and
 [line]
 
 ## 中文详细介绍
-**战斗伤害与击杀统计 (v1.2.0)**
+**战斗伤害与击杀统计 (v1.3.0)**
 
 ## 模组简介
 记录战斗伤害和击杀数，读档时尝试恢复存档关联的本地统计。

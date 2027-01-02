@@ -1,6 +1,6 @@
 # Dynasty Growth - Guard and Escort Scaling
 
-[DynastyGrowth-v1.0.0.zip](DynastyGrowth-v1.0.0.zip) · 作者 / Credit — 666622
+[DynastyGrowth-v1.0.0.zip](https://github.com/yg66yg/RogueTrader-Mods-Public/releases/download/mods-2027-01-02/DynastyGrowth-v1.0.0.zip) · 作者 / Credit — 666622
 
 ![DynastyGrowth](DynastyGrowth.png)
 

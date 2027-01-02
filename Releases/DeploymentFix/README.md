@@ -1,6 +1,6 @@
 # Large Party Deployment Fix
 
-[DeploymentFix-v1.0.0.zip](DeploymentFix-v1.0.0.zip) · 作者 / Credit — Antigravity
+[DeploymentFix-v1.0.0.zip](https://github.com/yg66yg/RogueTrader-Mods-Public/releases/download/mods-2027-01-02/DeploymentFix-v1.0.0.zip) · 作者 / Credit — Antigravity
 
 ![DeploymentFix](DeploymentFix.png)
 

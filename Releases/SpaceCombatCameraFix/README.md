@@ -1,11 +1,11 @@
 # Voidship Camera Fix
 
-[SpaceCombatCameraFix-v1.0.0.zip](SpaceCombatCameraFix-v1.0.0.zip) · 作者 / Credit — Antigravity
+[SpaceCombatCameraFix-v1.1.0.zip](https://github.com/yg66yg/RogueTrader-Mods-Public/releases/download/mods-2027-01-02/SpaceCombatCameraFix-v1.1.0.zip) · 作者 / Credit — Antigravity
 
 ![SpaceCombatCameraFix](SpaceCombatCameraFix.png)
 
 ## English Description
-**Voidship Camera Fix (v1.0.0)**
+**Voidship Camera Fix (v1.1.0)**
 
 ## Overview
 Addresses camera drift and stuck action views during ship attacks.
@@ -34,7 +34,7 @@ Enable in Unity Mod Manager (Ctrl + F10) and restart the game. Fire a ship weapo
 [line]
 
 ## 中文详细介绍
-**太空战镜头修复 (v1.0.0)**
+**太空战镜头修复 (v1.1.0)**
 
 ## 模组简介
 缓解舰船开火时镜头偏移和动作视角卡住的问题。

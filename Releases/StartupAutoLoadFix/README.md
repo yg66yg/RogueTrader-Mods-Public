@@ -1,11 +1,11 @@
 # Startup and Auto Load Fix
 
-[StartupAutoLoadFix-v1.0.2.zip](StartupAutoLoadFix-v1.0.2.zip) · 作者 / Credit — Antigravity
+[StartupAutoLoadFix-v1.0.3.zip](https://github.com/yg66yg/RogueTrader-Mods-Public/releases/download/mods-2027-01-02/StartupAutoLoadFix-v1.0.3.zip) · 作者 / Credit — Antigravity
 
 ![StartupAutoLoadFix](StartupAutoLoadFix.png)
 
 ## English Description
-**Startup and Auto Load Fix (v1.0.2)**
+**Startup and Auto Load Fix (v1.0.3)**
 
 ## Overview
 Skips the intro and schedules loading the last save after menu startup.
@@ -34,7 +34,7 @@ Enable in Unity Mod Manager (Ctrl + F10) and restart the game. Version 1.0.2 ski
 [line]
 
 ## 中文详细介绍
-**跳过开场与自动读档修复 (v1.0.2)**
+**跳过开场与自动读档修复 (v1.0.3)**
 
 ## 模组简介
 跳过开场动画，在主菜单加载后自动读取最近的存档。

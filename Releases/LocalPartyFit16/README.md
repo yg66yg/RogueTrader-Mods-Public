@@ -1,6 +1,6 @@
 # Party Fit 16 - Auto Fleet Augments and Gear Exchange
 
-[LocalPartyFit16-v1.7.0.zip](LocalPartyFit16-v1.7.0.zip) · 作者 / Credit — Codex
+[LocalPartyFit16-v1.7.0.zip](https://github.com/yg66yg/RogueTrader-Mods-Public/releases/download/mods-2027-01-02/LocalPartyFit16-v1.7.0.zip) · 作者 / Credit — Codex
 
 ![LocalPartyFit16](LocalPartyFit16.png)
 

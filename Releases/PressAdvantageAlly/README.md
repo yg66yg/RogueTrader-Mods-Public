@@ -1,6 +1,6 @@
 # Press the Advantage - Castable on Allies
 
-[PressAdvantageAlly-v1.0.0.zip](PressAdvantageAlly-v1.0.0.zip) · 作者 / Credit — Antigravity
+[PressAdvantageAlly-v1.0.0.zip](https://github.com/yg66yg/RogueTrader-Mods-Public/releases/download/mods-2027-01-02/PressAdvantageAlly-v1.0.0.zip) · 作者 / Credit — Antigravity
 
 ![PressAdvantageAlly](PressAdvantageAlly.png)
 

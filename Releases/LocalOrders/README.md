@@ -1,6 +1,6 @@
 # Repeat Orders - Unlimited Voice of Command
 
-[LocalOrders-v1.0.3.zip](LocalOrders-v1.0.3.zip) · 作者 / Credit — Codex
+[LocalOrders-v1.0.3.zip](https://github.com/yg66yg/RogueTrader-Mods-Public/releases/download/mods-2027-01-02/LocalOrders-v1.0.3.zip) · 作者 / Credit — Codex
 
 ![LocalOrders](LocalOrders.png)
 

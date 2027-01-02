@@ -1,11 +1,11 @@
 # Party Select All
 
-[PartySelectAll-v1.0.0.zip](PartySelectAll-v1.0.0.zip) · 作者 / Credit — Antigravity
+[PartySelectAll-v1.1.0.zip](https://github.com/yg66yg/RogueTrader-Mods-Public/releases/download/mods-2027-01-02/PartySelectAll-v1.1.0.zip) · 作者 / Credit — Antigravity
 
 ![PartySelectAll](PartySelectAll.png)
 
 ## English Description
-**Party Select All (v1.0.0)**
+**Party Select All (v1.1.0)**
 
 ## Overview
 Adds a Select All control to the PC party selection screen.
@@ -34,7 +34,7 @@ Enable in Unity Mod Manager (Ctrl + F10) and restart the game. Open the party se
 [line]
 
 ## 中文详细介绍
-**选人界面一键全选 (v1.0.0)**
+**选人界面一键全选 (v1.1.0)**
 
 ## 模组简介
 在电脑版队伍选择界面增加全选操作。

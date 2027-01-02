@@ -1,11 +1,11 @@
 # Quest Journal Groups
 
-[RTQuestJournalSort-v1.0.0.zip](RTQuestJournalSort-v1.0.0.zip) · 作者 / Credit — Antigravity
+[RTQuestJournalSort-v1.1.0.zip](https://github.com/yg66yg/RogueTrader-Mods-Public/releases/download/mods-2027-01-02/RTQuestJournalSort-v1.1.0.zip) · 作者 / Credit — Antigravity
 
 ![RTQuestJournalSort](RTQuestJournalSort.png)
 
 ## English Description
-**Quest Journal Groups (v1.0.0)**
+**Quest Journal Groups (v1.1.0)**
 
 ## Overview
 Groups journal entries by chapter and topic and separates companion quests.
@@ -34,7 +34,7 @@ Enable in Unity Mod Manager (Ctrl + F10) and restart the game. Open the journal 
 [line]
 
 ## 中文详细介绍
-**任务日志分类与状态分组 (v1.0.0)**
+**任务日志分类与状态分组 (v1.1.0)**
 
 ## 模组简介
 按章节和主题整理任务日志，单独归类同伴任务。

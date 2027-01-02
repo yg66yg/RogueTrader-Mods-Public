@@ -1,11 +1,11 @@
 # Cursor Hover Fix
 
-[CursorHoverFix-v1.0.0.zip](CursorHoverFix-v1.0.0.zip) · 作者 / Credit — Antigravity
+[CursorHoverFix-v1.1.0.zip](https://github.com/yg66yg/RogueTrader-Mods-Public/releases/download/mods-2027-01-02/CursorHoverFix-v1.1.0.zip) · 作者 / Credit — Antigravity
 
 ![CursorHoverFix](CursorHoverFix.png)
 
 ## English Description
-**Cursor Hover Fix (v1.0.0)**
+**Cursor Hover Fix (v1.1.0)**
 
 ## Overview
 Refreshes the pointer when switching between units and interactive objects.
@@ -34,7 +34,7 @@ Enable in Unity Mod Manager (Ctrl + F10) and restart the game. Move the pointer 
 [line]
 
 ## 中文详细介绍
-**交互悬停光标修复 (v1.0.0)**
+**交互悬停光标修复 (v1.1.0)**
 
 ## 模组简介
 修复鼠标在单位和交互物体间切换时光标未刷新的问题。

@@ -1,11 +1,11 @@
 # Unlimited Ally Buffs
 
-[UnlimitedAllyBuffs-v1.4.0.zip](UnlimitedAllyBuffs-v1.4.0.zip) · 作者 / Credit — Antigravity
+[UnlimitedAllyBuffs-v1.5.0.zip](https://github.com/yg66yg/RogueTrader-Mods-Public/releases/download/mods-2027-01-02/UnlimitedAllyBuffs-v1.5.0.zip) · 作者 / Credit — Antigravity
 
 ![UnlimitedAllyBuffs](UnlimitedAllyBuffs.png)
 
 ## English Description
-**Unlimited Ally Buffs (v1.4.0)**
+**Unlimited Ally Buffs (v1.5.0)**
 
 ## Overview
 Relaxes range and repeat application restrictions for allied buffs.
@@ -34,7 +34,7 @@ Enable in Unity Mod Manager (Ctrl + F10) and restart the game. Try a support ski
 [line]
 
 ## 中文详细介绍
-**友军增益叠加与远距施法 (v1.4.0)**
+**友军增益叠加与远距施法 (v1.5.0)**
 
 ## 模组简介
 放宽友军增益技能的距离与重复施加限制。

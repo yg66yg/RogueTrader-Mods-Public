@@ -1,6 +1,6 @@
 # RT Chinese Captions - Exploration and Bark Subtitles
 
-[RTChineseCaptions-v2.0.0.zip](RTChineseCaptions-v2.0.0.zip) · 作者 / Credit — Local
+[RTChineseCaptions-v2.0.0.zip](https://github.com/yg66yg/RogueTrader-Mods-Public/releases/download/mods-2027-01-02/RTChineseCaptions-v2.0.0.zip) · 作者 / Credit — Local
 
 ![RTChineseCaptions](RTChineseCaptions.png)
 

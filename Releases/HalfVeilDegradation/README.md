@@ -1,11 +1,11 @@
 # Half Veil Degradation (50 Percent)
 
-[HalfVeilDegradation-v1.0.0.zip](HalfVeilDegradation-v1.0.0.zip) · 作者 / Credit — Antigravity
+[HalfVeilDegradation-v1.1.0.zip](https://github.com/yg66yg/RogueTrader-Mods-Public/releases/download/mods-2027-01-02/HalfVeilDegradation-v1.1.0.zip) · 作者 / Credit — Antigravity
 
 ![HalfVeilDegradation](HalfVeilDegradation.png)
 
 ## English Description
-**Half Veil Degradation (50%) (v1.0.0)**
+**Half Veil Degradation (50%) (v1.1.0)**
 
 ## Overview
 Hooks VeilThicknessCounter.Value setter so every increase to Veil Degradation is halved (50%). Odd increments are accurately preserved via remainder accumulation so nothing is lost or rounded unfairly, while veil reduction and out-of-combat clearing remain vanilla.
@@ -36,7 +36,7 @@ Works automatically once enabled in UMM.
 [line]
 
 ## 中文详细介绍
-**障壁恶化增速减半 (50%) (v1.0.0)**
+**障壁恶化增速减半 (50%) (v1.1.0)**
 
 ## 模组简介
 拦截 VeilThicknessCounter.Value 属性写入，使所有导致亚空间障壁恶化上升的数值增速减半（50%），并通过余数累计精确处理奇数增量；障壁下降与脱战清零（ClearVeil / ResetValueOutOfCombat）保持原版不变。

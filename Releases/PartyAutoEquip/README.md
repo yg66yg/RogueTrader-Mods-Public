@@ -1,11 +1,11 @@
 # Party Auto Equip and Cargo Organizer
 
-[PartyAutoEquip-v2.2.0.zip](PartyAutoEquip-v2.2.0.zip) · 作者 / Credit — Antigravity
+[PartyAutoEquip-v2.3.0.zip](https://github.com/yg66yg/RogueTrader-Mods-Public/releases/download/mods-2027-01-02/PartyAutoEquip-v2.3.0.zip) · 作者 / Credit — Antigravity
 
 ![PartyAutoEquip](PartyAutoEquip.png)
 
 ## English Description
-**Party Auto Equip & Cargo Organizer (v2.2.0)**
+**Party Auto Equip & Cargo Organizer (v2.3.0)**
 
 ## Overview
 Smart auto-equipper and cargo organizer for your entire Rogue Trader retinue. Scores items per companion build and stats (Pasqal, Yrliet, Argenta, Heinrix, Cassia, Idira, Jae, Abelard, Kibellah, etc.), equips both weapon sets and all accessory slots—including pets/familiars (PetProtocol)—and optionally moves surplus gear to cargo with auto-cargo enabled. Also supports JSON state export and external plan application.
@@ -36,7 +36,7 @@ Use Ctrl+F10 to open the mod panel. Ctrl+Shift+Alt+E is optional and disabled by
 [line]
 
 ## 中文详细介绍
-**全队智能配装与货仓整理 (v2.2.0)**
+**全队智能配装与货仓整理 (v2.3.0)**
 
 ## 模组简介
 全队（含替补同伴与仿生物/宠物）智能配装与货仓整理插件：根据角色定位与属性为全员（含两套武器与全部饰品槽位）及宠物评分换装，并自动将多余普通装备移入货仓且开启自动进仓；同时支持导出完整词条清单（full_state.json）及通过 command.json 应用外部配装方案。

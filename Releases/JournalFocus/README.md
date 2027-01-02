@@ -1,6 +1,6 @@
 # Journal Focus - Quest Routes and Location Index
 
-[JournalFocus-v2.2.0.zip](JournalFocus-v2.2.0.zip) · Codex
+[JournalFocus-v2.2.0.zip](https://github.com/yg66yg/RogueTrader-Mods-Public/releases/download/mods-2027-01-02/JournalFocus-v2.2.0.zip) · Codex
 
 ![JournalFocus](JournalFocus.png)
 

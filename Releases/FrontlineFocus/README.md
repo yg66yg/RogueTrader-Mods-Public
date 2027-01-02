@@ -1,6 +1,6 @@
 # Frontline Focus - Combat Deploy and Dialog HUD
 
-[FrontlineFocus-v1.6.3.zip](FrontlineFocus-v1.6.3.zip) · 作者 / Credit — Codex
+[FrontlineFocus-v1.6.3.zip](https://github.com/yg66yg/RogueTrader-Mods-Public/releases/download/mods-2027-01-02/FrontlineFocus-v1.6.3.zip) · 作者 / Credit — Codex
 
 ![FrontlineFocus](FrontlineFocus.png)
 
