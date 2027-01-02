@@ -1,64 +1,18 @@
-Dialog Checkpoint and Opening Autosaves v0.5.0
-作者 / Author — RT Modding
+[b]Dialog Checkpoint and Opening Autosaves v0.6.3[/b]
 
-[size=5][b]English Description[/b][/size]
-[b]Dialog Checkpoint & Opening Autosaves (v0.5.0)[/b]
+Save during supported single-player conversations outside combat. Loading a dialogue checkpoint attempts to restore the current cue and local dialogue state. Version 0.6.3 improves checkpoints for scripted conversations by letting the game resume eligible scenes through its own dialogue flow.
 
-[size=4][b]Overview[/b][/size]
-Unlocks manual, quick, and auto saves during single-player non-combat dialogs by embedding the exact dialog, cue, speaker, and local state into the save header (DialogCheckpoint_v1) and restoring it upon loading. Also raises the autosave slot minimum to 30 and triggers opening autosaves when entering combat, dialogs, cutscenes, or new quests.
+With autosaves enabled, the mod raises the slot minimum to 30 and requests checkpoints at the start of eligible dialogues, battles, cutscenes and new quests. Toggle opening autosaves in UMM. Multiplayer and single-save mode are excluded from opening autosaves. Keep separate manual saves before major scenes.
 
-[size=4][b]Key Features[/b][/size]
-[list]
-[*]Save and reload seamlessly right in the middle of conversations.
-[*]Expands autosave slots to at least 30 when enabled.
-[*]Opening autosaves on Combat, Dialog, Cutscene, and New Quest start.
-[*]Automatically disables in Multiplayer and OnlyOneSave (Grim Darkness) mode.
-[/list]
+Back up saves and close the game. Install the ZIP with Unity Mod Manager 0.25.0 or later. Check that DialogCheckpoint contains Info.json and DialogCheckpoint063.dll, then enable it with Ctrl + F10.
 
-[size=4][b]Usage & Controls[/b][/size]
-Save/load normally during dialogs. Toggle opening autosaves via UMM (Ctrl + F10).
+[b]中文说明[/b]
 
-[size=4][b]Requirements & Compatibility[/b][/size]
-[list]
-[*]Requires [url=https://www.nexusmods.com/site/mods/21]Unity Mod Manager[/url].
-[*]None.
-[/list]
+单人非战斗对话中可在支持的节点保存，读档时尝试还原当前台词与对话状态。0.6.3 改进剧情对话的开场存档，让符合条件的场景沿游戏原生对话流程继续。
 
-[size=4][b]Installation[/b][/size]
-[list=1]
-[*]Download the main archive and extract or install via Unity Mod Manager (UMM).
-[*]Ensure the folder [b]DialogCheckpoint[/b] containing [b]Info.json[/b] and [b]DialogCheckpoint05.dll[/b] is placed inside: [code]%AppData%\..\LocalLow\Owlcat Games\Warhammer 40000 Rogue Trader\UnityModManager\[/code]
-[*]Launch the game and verify the mod is enabled in UMM (Ctrl + F10).
-[/list]
+开启自动存档后，槽位下限提高到 30 个。符合条件的对话、战斗、过场或新任务开始时会尝试存档。可在 UMM 面板开关开场存档，多人和一命模式下停用此功能。重要剧情前请另留手动存档。
 
-[line]
+备份存档并退出游戏，用 Unity Mod Manager 0.25.0 或更高版本安装压缩包。确认 DialogCheckpoint 文件夹内包含 Info.json 和 DialogCheckpoint063.dll，启动后按 Ctrl + F10 确认已启用。
 
-[size=5][b]中文详细介绍[/b][/size]
-[b]对话与事件自动存档 (v0.5.0)[/b]
-
-[size=4][b]模组简介[/b][/size]
-在单人非战斗对话中解锁手动/快速与自动存档，将当前对话、台词节点、说话人及状态以 DialogCheckpoint_v1 数据嵌入存档头，读档后自动还原至原对话页；开启自动存档时将自动存档槽位下限提升至至少 30 个，并在进入战斗、对话、剧情或新任务时自动触发开场存档。
-
-[size=4][b]核心功能[/b][/size]
-[list]
-[*]支持在对话进行到一半时随时保存与读档还原。
-[*]开启自动存档时将自动存档槽位下限提升至至少 30 个。
-[*]支持战斗、对话、剧情与新任务开场自动存档（UMM 面板可开关）。
-[*]在多人模式与一命模式（OnlyOneSave）下自动停用。
-[/list]
-
-[size=4][b]使用方法与设置[/b][/size]
-对话中直接正常存档/读档即可。按 Ctrl + F10 打开 UMM 面板可开关事件开场自动存档。
-
-[size=4][b]前置要求与兼容性[/b][/size]
-[list]
-[*]需要安装 [url=https://www.nexusmods.com/site/mods/21]Unity Mod Manager[/url]。
-[*]无额外前置依赖。
-[/list]
-
-[size=4][b]安装说明[/b][/size]
-[list=1]
-[*]下载主文件压缩包，使用 Unity Mod Manager 直接安装或手动解压。
-[*]确保包含 [b]Info.json[/b] 与 [b]DialogCheckpoint05.dll[/b] 的 [b]DialogCheckpoint[/b] 文件夹位于以下路径：[code]%AppData%\..\LocalLow\Owlcat Games\Warhammer 40000 Rogue Trader\UnityModManager\[/code]
-[*]启动游戏，按 Ctrl + F10 打开 UMM 面板确认模组已启用即可。
-[/list]
+[b]Credit / 署名[/b]
+RT Modding

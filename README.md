@@ -13,14 +13,14 @@
 | [Abital - The Thirteenth Bell - 阿比塔尔 · 第十三声铃](Releases/Abital/) | [v1.3.1](Releases/Abital/Abital-v1.3.1.zip) | 666622 |
 | [Bring It Down Reload & Extra Shot - 把他干掉！& 瞄准破绽 & 决战时刻：满弹+0费开枪](Releases/BringItDownReloadAndShot/) | [v1.4.1](Releases/BringItDownReloadAndShot/BringItDownReloadAndShot-v1.4.1.zip) | Antigravity |
 | [Dialog Break - Pause Dialog & Explore - 暂停对话 · 返回世界](Releases/DialogBreak/) | [v1.0.4](Releases/DialogBreak/DialogBreak-v1.0.4.zip) | Codex |
-| [Dialog Checkpoint & Opening Autosaves - 对话与事件自动存档](Releases/DialogCheckpoint/) | [v0.5.0](Releases/DialogCheckpoint/DialogCheckpoint-v0.5.0.zip) | RT Modding |
+| [Dialog Checkpoint & Opening Autosaves - 对话与事件自动存档](Releases/DialogCheckpoint/) | [v0.6.3](Releases/DialogCheckpoint/DialogCheckpoint-v0.6.3.zip) | RT Modding |
 | [1.5x Movement Points & Full MP Bring It Down - 移动点 1.5 倍 / 把它干掉！满移动点](Releases/DoubleMovement/) | [v1.2.0](Releases/DoubleMovement/DoubleMovement-v1.2.0.zip) | Codex |
 | [Dynasty Growth - Guard & Escort Scaling - 王朝卫队与护航舰队 · 动态成长](Releases/DynastyGrowth/) | [v1.0.0](Releases/DynastyGrowth/DynastyGrowth-v1.0.0.zip) | 666622 |
 | [Eurac Light - Soft Global Lighting - 全区域柔和光照优化](Releases/EuracLight/) | [v2.0.0](Releases/EuracLight/EuracLight-v2.0.0.zip) | Local |
 | [Frontline Focus - Combat, Deploy & Dialog HUD - 镜头优化、前排布阵与回合保留](Releases/FrontlineFocus/) | [v1.6.3](Releases/FrontlineFocus/FrontlineFocus-v1.6.3.zip) | Codex |
 | [Half Veil Degradation (50%) - 障壁恶化增速减半 (50%)](Releases/HalfVeilDegradation/) | [v1.1.0](Releases/HalfVeilDegradation/HalfVeilDegradation-v1.1.0.zip) | Antigravity |
 | [High View - Extended Camera Zoom Out - 高空视角与全高度去雾](Releases/HighView/) | [v1.4.1](Releases/HighView/HighView-v1.4.1.zip) | Codex |
-| [Journal Focus - Auto-Scroll to Selected Quest - 任务日志快速定位](Releases/JournalFocus/) | [v1.1.0](Releases/JournalFocus/JournalFocus-v1.1.0.zip) | Codex |
+| [Journal Focus - Quest Routes and Location Index - 任务日志定位与行动路线](Releases/JournalFocus/) | [v2.2.0](Releases/JournalFocus/JournalFocus-v2.2.0.zip) | Codex |
 | [Linear Camera - Snappy Panning - 线性快速镜头](Releases/LinearCamera/) | [v1.1.0](Releases/LinearCamera/LinearCamera-v1.1.0.zip) | Antigravity |
 | [Enemy HP Diminishing Curve (DifficultyMod Addon) - 敌人生命递减倍率](Releases/LocalDoubleHP/) | [v1.3.0](Releases/LocalDoubleHP/LocalDoubleHP-v1.3.0.zip) | 666622 |
 | [RTInventory & BetterTypeSorting Compat Patch - 背包分类与增强兼容补丁](Releases/LocalInventoryCompat/) | [v1.0.1](Releases/LocalInventoryCompat/LocalInventoryCompat-v1.0.1.zip) | Antigravity |
